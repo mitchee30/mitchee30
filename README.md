@@ -1,24 +1,4 @@
-### Hi, I'm Wenbo
-
-Electrical Engineering student at the University of Waterloo. Most interested in firmware, real-time Linux and embedded systems.
-
-```text
-wenbo@zhi
----------
-OS ............ macOS / Linux / Windows
-Host .......... University of Waterloo
-Kernel ........ Honours Electrical Engineering (Co-op, class of 2030)
-Shell ......... bash
-
-Now ........... Web developer co-op, Electrium Mobility
-                Electrical team, Midnight Sun Solar Car
-Before ........ Control software intern, Sioux Technologies
-Looking for ... Summer 2027 co-op (May-Aug): firmware, embedded, software
-
-Languages ..... C, C++17, Python, TypeScript, JavaScript, SQL, VHDL, Bash
-Systems ....... Real-time Linux (PREEMPT_RT), CAN, SocketCAN, POSIX
-Tools ......... Git, CMake, GoogleTest, GitHub Actions, Next.js, Supabase
-```
+<img src="profile-card.png" width="803" alt="Wenbo Zhi: Honours Electrical Engineering (Co-op) at the University of Waterloo. Co-op web developer at Electrium Mobility, electrical team at Midnight Sun Solar Car. Open to a Summer 2027 co-op." />
 
 [Email](mailto:m4zhi@uwaterloo.ca) · [LinkedIn](https://linkedin.com/in/wenbozhi) · [Website](https://mitchee30.github.io/personal-web/)
 

@@ -1,0 +1,12 @@
+{
+  "name": "profile-card",
+  "private": true,
+  "description": "Renders profile-card.png",
+  "scripts": {
+    "build": "node render.js card.json ../profile-card.png 2"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.5",
+    "playwright": "1.56.1"
+  }
+}

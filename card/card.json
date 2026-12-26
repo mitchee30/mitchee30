@@ -1,0 +1,165 @@
+{
+  "width": 1205,
+  "radius": 22,
+  "bottomPad": 52.1,
+  "ruleRise": 7,
+  "ruleThickness": 1,
+  "ligatures": true,
+  "colors": {
+    "bg": "rgb(239,242,246)",
+    "title": "rgb(26,40,71)",
+    "key": "rgb(40,87,171)",
+    "dots": "rgb(175,181,192)",
+    "value": "rgb(37,42,56)",
+    "header": "rgb(151,67,34)",
+    "rule": "rgb(178,184,195)",
+    "portrait": "rgb(48,54,68)"
+  },
+  "info": [
+    {
+      "type": "title",
+      "text": "wenbo@zhi"
+    },
+    {
+      "type": "kv",
+      "key": "OS",
+      "value": "macOS / Windows / Linux"
+    },
+    {
+      "type": "kv",
+      "key": "Uptime",
+      "value": "19 years, 7 months, 9 days"
+    },
+    {
+      "type": "kv",
+      "key": "Host",
+      "value": "University of Waterloo"
+    },
+    {
+      "type": "kv",
+      "key": "Kernel",
+      "value": "Honours Electrical Engineering"
+    },
+    {
+      "type": "cont",
+      "value": "(Co-op, Expected 2030)"
+    },
+    {
+      "type": "kv",
+      "key": "Shell",
+      "value": "bash"
+    },
+    {
+      "type": "blank"
+    },
+    {
+      "type": "kv",
+      "key": "Languages.Programming",
+      "value": "C/C++, Python, JavaScript,"
+    },
+    {
+      "type": "cont",
+      "value": "PowerShell, Bash, NSIS, VHDL"
+    },
+    {
+      "type": "kv",
+      "key": "Languages.Human",
+      "value": "English, Mandarin"
+    },
+    {
+      "type": "kv",
+      "key": "Technologies",
+      "value": "RTOS (PREEMPT_RT), CI/CD, DSP,"
+    },
+    {
+      "type": "cont",
+      "value": "Embedded Firmware, PCB Assembly"
+    },
+    {
+      "type": "kv",
+      "key": "Tools",
+      "value": "Git, CMake, CODESYS, LTspice,"
+    },
+    {
+      "type": "cont",
+      "value": "MATLAB/Simulink, LaTeX"
+    },
+    {
+      "type": "blank"
+    },
+    {
+      "type": "kv",
+      "key": "Hobbies.Software",
+      "value": "Real-Time Systems, Firmware"
+    },
+    {
+      "type": "kv",
+      "key": "Hobbies.Hardware",
+      "value": "PCB Assembly, Solar Race Cars"
+    },
+    {
+      "type": "blank"
+    },
+    {
+      "type": "header",
+      "text": "Contact"
+    },
+    {
+      "type": "kv",
+      "key": "Email",
+      "value": "m4zhi@uwaterloo.ca"
+    },
+    {
+      "type": "kv",
+      "key": "GitHub",
+      "value": "github.com/mitchee30"
+    },
+    {
+      "type": "kv",
+      "key": "LinkedIn",
+      "value": "linkedin.com/in/wenbozhi"
+    },
+    {
+      "type": "kv",
+      "key": "Portfolio",
+      "value": "mitchee30.github.io/personal-web"
+    },
+    {
+      "type": "blank"
+    },
+    {
+      "type": "header",
+      "text": "Currently"
+    },
+    {
+      "type": "kv",
+      "key": "Co-op",
+      "value": "Electrium Mobility"
+    },
+    {
+      "type": "cont",
+      "value": "(Web Developer)"
+    },
+    {
+      "type": "kv",
+      "key": "Design Team",
+      "value": "Midnight Sun Solar Car"
+    },
+    {
+      "type": "kv",
+      "key": "Projects",
+      "value": "Vehicle Signal Simulator,"
+    },
+    {
+      "type": "cont",
+      "value": "DeployGuard CLI"
+    },
+    {
+      "type": "kv",
+      "key": "Status",
+      "value": "Open to Summer 2027 Co-op"
+    }
+  ],
+  "portraitOffset": 1,
+  "portraitFile": "portrait.txt"
+}
