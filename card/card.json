@@ -1,7 +1,7 @@
 {
   "width": 1205,
   "radius": 22,
-  "bottomPad": 52.1,
+  "bottomPad": 40,
   "ruleRise": 7,
   "ruleThickness": 1,
   "ligatures": true,
@@ -160,6 +160,8 @@
       "value": "Open to Summer 2027 Co-op"
     }
   ],
-  "portraitOffset": 1,
+  "lineHeight": 22.0,
+  "portraitLineHeight": 19.0,
+  "titleBaseline": 48,
   "portraitFile": "portrait.txt"
 }

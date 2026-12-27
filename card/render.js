@@ -15,26 +15,35 @@ if (spec.portraitFile) spec.portrait = fs.readFileSync(path.resolve(path.dirname
 const C = spec.colors;
 
 const CW = 9; // column width
-const LH = 28.357; // line pitch
+const LH = 28.357; // height of each text box (only sets where the baseline sits in it)
+const ASC = 19.3; // baseline offset inside that box (JetBrains Mono 15px)
 const X0 = 3.5; // x of column 0
-const BASE1 = 83.93; // baseline of line 1
-const ASC = 19.3; // baseline offset inside a 28.357px line box (JetBrains Mono 15px)
+const PITCH = spec.lineHeight || 28.357; // distance between info lines
+const BASE0 = spec.titleBaseline || 55.57; // baseline of the title line
+const P_PITCH = spec.portraitLineHeight || PITCH; // distance between portrait lines
 const INFO = 63; // first column of the info block
 const DOTS_END = 96; // last column of the leader dots
 const VALUE = 98; // value column
 const RULE_END = 1164.5;
 
-const baseline = (k) => BASE1 + (k - 1) * LH;
+const baseline = (k) => BASE0 + k * PITCH;
 const x = (col) => X0 + col * CW;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const span = (col, k, text, color, weight = 400) =>
-  `<div class="t" style="left:${x(col).toFixed(2)}px;top:${(baseline(k) - ASC).toFixed(3)}px;color:${color};font-weight:${weight}">${esc(text)}</div>`;
+const spanAt = (col, base, text, color, weight = 400) =>
+  `<div class="t" style="left:${x(col).toFixed(2)}px;top:${(base - ASC).toFixed(3)}px;color:${color};font-weight:${weight}">${esc(text)}</div>`;
+const span = (col, k, text, color, weight) => spanAt(col, baseline(k), text, color, weight);
 // Rules sit on whole pixels so every one renders with the same weight.
 const rule = (fromCol, k) =>
   `<div class="r" style="left:${Math.round(x(fromCol))}px;width:${Math.round(RULE_END - x(fromCol))}px;top:${Math.round(baseline(k) - spec.ruleRise)}px"></div>`;
 
 const parts = [];
-spec.portrait.forEach((line, r) => parts.push(span(0, r + 1 + (spec.portraitOffset || 0), line, C.portrait)));
+const lines = spec.info.length;
+// The portrait is centred on the info block (from the top of the title to the last line).
+const infoTop = baseline(0) - 11;
+const infoBottom = baseline(lines - 1) + 4;
+const portraitHeight = (spec.portrait.length - 1) * P_PITCH + 15;
+const portraitBase0 = spec.portraitBaseline ?? (infoTop + infoBottom) / 2 - portraitHeight / 2 + 11;
+spec.portrait.forEach((line, r) => parts.push(spanAt(0, portraitBase0 + r * P_PITCH, line, C.portrait)));
 
 spec.info.forEach((item, k) => {
   if (!item || item.type === 'blank') return;
@@ -56,7 +65,6 @@ spec.info.forEach((item, k) => {
   }
 });
 
-const lines = Math.max(spec.info.length, spec.portrait.length + 1);
 const height = Math.round(baseline(lines - 1) + spec.bottomPad);
 const font = (w) => 'file://' + path.resolve(__dirname, `node_modules/@fontsource/jetbrains-mono/files/jetbrains-mono-latin-${w}-normal.woff2`);
 const html = `<!doctype html><meta charset="utf-8"><style>
